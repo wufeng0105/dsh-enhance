@@ -2,7 +2,7 @@
  * `tools/compat-diff.mjs` 的离线测试：fixture 全本地，零网络。
  *
  * fixture 是临时目录里的真 git 仓库（`git init` + 两 tag），文件按 9 个核验包的路径
- * 布局摆放——工具按 docs/compatibility.md 第 2 步的包清单列变更，fixture 文件必须
+ * 布局摆放——工具按 docs/compatibility.md 第 1.2 节（有变更时读逐文件 diff）的包清单列变更，fixture 文件必须
  * 落在这些路径下才会被数进去：
  *   - `packages/core/system-prompt/src/seam.ts`：两 tag 间变更，内容含
  *     `ctx.on('approval/request')` → SEAM-HIT（cordis 插件 API）；

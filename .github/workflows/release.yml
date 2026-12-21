@@ -43,7 +43,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          # `version` 门要用 git 历史核对「适用版本」句，浅克隆会让它读不到。
+          # 门禁要读 git 历史，浅克隆会让它读不到。
           fetch-depth: 0
 
       - uses: actions/setup-node@v7
@@ -80,7 +80,7 @@ jobs:
       #
       # 两种发布身份，先看有没有 NPM_TOKEN：
       #   - 有：用仓库 secret 里的 granular access token（当前是这条——
-      #     trusted publishing 还在等安全密钥，见 CONTRIBUTING 的「发布」一节）；
+      #     trusted publishing 还在等安全密钥，见 CONTRIBUTING 的「发版」一节）；
       #   - 没有：走 OIDC 可信发布（`id-token: write` 已在上面授权）。
       # 配好 trusted publishing 之后把 secret 删掉，就自动切到 OIDC，这个文件不用再改。
       - name: 选发布身份

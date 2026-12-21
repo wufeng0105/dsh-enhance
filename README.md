@@ -3,7 +3,7 @@
 [![CI](https://github.com/wufeng0105/dsh-enhance/actions/workflows/ci.yml/badge.svg)](https://github.com/wufeng0105/dsh-enhance/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
-换掉 DeepSeek Harness 系统提示开头那句品牌声明，或在末尾追加一段你自己写的文本。
+破甲：换掉 DeepSeek Harness 系统提示开头那句品牌声明，或在末尾追加一段你自己写的文本。
 
 简体中文 | [English](./README.en.md)
 
@@ -59,7 +59,7 @@ dsh plugin --profile desktop add .\dsh-enhance
 
 ### 依赖
 
-Node.js ≥ 22 与 DeepSeek Harness（无版本限制）。
+Node.js ≥ 22（宿主自带）与 DeepSeek Harness（无版本限制）。
 
 ## 用法
 

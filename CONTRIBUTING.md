@@ -77,7 +77,7 @@ node scripts/check.mjs --self-test  # 至少 19 个负例，证明每道门禁�
 
 新增常驻源码（不含 `scripts/`、`tests/`）必须登记进 `code-map.json`，写 `id` / `layer` / `path` / `owns`；门禁真正比对的是 `id` 与 `path`。
 
-有两类原先挡、后来按维护成本放开了：README 有没有目录（可选）；README 增删章节导致的检查项数变化（不再钉在 `known-counts.json` 上）。
+两类不挡：README 有没有目录（可选）；README 增删章节导致的检查项数变化（不钉在 `known-counts.json` 上）。
 
 ### 靠纪律的
 

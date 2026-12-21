@@ -238,8 +238,7 @@ function gateDocs(base = root) {
  * README 门禁：结构性的写作约束——章节顺序、站内链接是否失效、图是否真的存在、
  * ToC 是否覆盖全部二级标题、代码块有没有标语言、许可证是不是最后一节。
  *
- * 与 version 门不重叠：version 门只管「README 必须逐字含 package.json 派生的那句
- * 适用版本」，这里管其余部分。
+ * 与 version 门不重叠：version 门管版本号与包名一致，这里管 README 结构。
  */
 function gateReadmeGate(base = root) {
   try {

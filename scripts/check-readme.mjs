@@ -6,8 +6,7 @@
  * 代码块有没有标语言、许可证是不是最后一节。它们的共同点是：
  * 人眼核对容易漏，漏了就静默退化（链接红了没人知道，ToC 少一节没人知道）。
  *
- * 与 version 门的关系：version 门只管「README 必须逐字含 package.json 派生的那句
- * 适用版本」。这里管其余部分，两边不重叠。
+ * 与 version 门的关系：version 门管版本号与包名一致，这里管 README 结构，两边不重叠。
  *
  * 两种用法：
  *   - 当门禁：`import { gateReadme } from './check-readme.mjs'`；
